@@ -1,0 +1,353 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سلة المشتريات — CUPS BLACK EG</title>
+  <meta name="description" content="راجع منتجاتك ومواصفات الطباعة قبل إتمام الطلب.">
+  <link rel="icon" href="../assets/images/logo.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#B91C3B',
+        'brand-charcoal': '#171717',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#930028',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#B91C3B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#171717',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E5E5',
+        'light-on-secondary-container': '#171717',
+        'light-tertiary': '#005149',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E0F2F1',
+        'light-on-tertiary-container': '#003732',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAFAFA',
+        'light-on-background': '#171717',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E5E5E5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F5F5',
+        'light-surface-container': '#EFEFEF',
+        'light-surface-container-high': '#E5E5E5',
+        'light-surface-container-highest': '#D4D4D4',
+        'light-on-surface': '#171717',
+        'light-surface-variant': '#F5F5F5',
+        'light-on-surface-variant': '#525252',
+        'light-outline': '#737373',
+        'light-outline-variant': '#E5E5E5',
+        'light-inverse-surface': '#171717',
+        'light-inverse-on-surface': '#FAFAFA',
+        'light-inverse-primary': '#FFB3B6',
+        'dark-primary': '#FFB3B6',
+        'dark-on-primary': '#680019',
+        'dark-primary-container': '#B91C3B',
+        'dark-on-primary-container': '#FFCECF',
+        'dark-secondary': '#E5E5E5',
+        'dark-on-secondary': '#171717',
+        'dark-secondary-container': '#262626',
+        'dark-on-secondary-container': '#FAFAFA',
+        'dark-tertiary': '#83D5C9',
+        'dark-on-tertiary': '#003732',
+        'dark-tertiary-container': '#006B61',
+        'dark-on-tertiary-container': '#96E8DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121212',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#171717',
+        'dark-surface-dim': '#121212',
+        'dark-surface-bright': '#262626',
+        'dark-surface-container-lowest': '#0D0D0D',
+        'dark-surface-container-low': '#1F1F1F',
+        'dark-surface-container': '#262626',
+        'dark-surface-container-high': '#303030',
+        'dark-surface-container-highest': '#404040',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-variant': '#262626',
+        'dark-on-surface-variant': '#A3A3A3',
+        'dark-outline': '#737373',
+        'dark-outline-variant': '#303030',
+        'dark-inverse-surface': '#F5F5F5',
+        'dark-inverse-on-surface': '#171717',
+        'dark-inverse-primary': '#930028',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-surface font-body" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-brand-charcoal text-light-inverse-on-surface py-2 px-page-margin">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+      <p class="font-label text-label-md" data-design-text-token="label-md">
+        طباعة مخصصة لهوية علامتك التجارية — تجهيز خلال 3 إلى 5 أيام عمل وشحن لجميع محافظات مصر
+      </p>
+      <div class="flex items-center gap-gutter-md font-label text-label-sm">
+        <span data-design-text-token="label-sm">مراجعة مجانية لملفات التصميم قبل الطباعة</span>
+        <span aria-hidden="true">|</span>
+        <a href="tel:+201004829100" class="font-mono text-mono-md tabular-nums" dir="ltr">+20 100 482 9100</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared App Header -->
+  <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="../index.html" class="flex items-center gap-gutter-sm shrink-0">
+          <img src="../assets/images/logo.png" alt="CUPS BLACK EG" class="h-12 w-12 object-contain rounded">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">CUPS BLACK EG</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">للمطبوعات الدعائية والتغليف</span>
+          </div>
+        </a>
+
+        <nav aria-label="التنقل الرئيسي" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">الرئيسية</a>
+          <a href="../products/code.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">المنتجات والتصنيفات</a>
+          <a href="../product/code.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">تخصيص منتج</a>
+          <a href="../index.html#bulk-quote" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-1 transition-colors duration-state-change" data-design-text-token="label-lg">طلبات الشركات</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../login/code.html" class="hidden sm:inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+          <span>حسابي</span>
+        </a>
+
+        <a href="../index.html#bulk-quote" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">اطلب عرض سعر</span>
+        </a>
+
+        <a href="../cart/code.html" aria-current="page" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="سلة المشتريات" class="relative inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span data-cart-badge hidden class="absolute -top-1.5 -left-1.5 w-5 h-5 rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </a>
+      </div>
+    </div>
+    <nav aria-label="التنقل على الجوال" class="lg:hidden border-t border-light-outline-variant px-page-margin py-2 flex items-center gap-gutter-lg overflow-x-auto">
+      <a href="../index.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap py-1">الرئيسية</a>
+      <a href="../products/code.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap py-1">المنتجات</a>
+      <a href="../product/code.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap py-1">تخصيص منتج</a>
+      <a href="../index.html#bulk-quote" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap py-1">طلبات الشركات</a>
+      <a href="../login/code.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary whitespace-nowrap py-1 sm:hidden">حسابي</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-10">
+    <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">سلة المشتريات</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">راجع المواصفات والكميات وملفات التصميم قبل تأكيد الطلب</p>
+      </div>
+      <a href="../products/code.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+        <span>إضافة منتجات أخرى</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+      </a>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Cart Items Column -->
+      <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <template id="cart-item-template">
+        <article class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-md flex flex-col sm:flex-row gap-gutter-md items-start sm:items-center justify-between">
+          <div class="flex items-start gap-gutter-md">
+            <img data-f="img" src="../assets/images/cups.png" alt="أكواب ورقية دبل وول 8 أونز" class="w-24 h-24 rounded object-cover border border-light-outline-variant shrink-0">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg"><a data-f="name" class="hover:text-light-primary"></a></h2>
+              <p data-f="specs" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"></p>
+              <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-sm py-1 rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">attach_file</span>
+                <span data-f="file"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-lg self-end sm:self-center">
+            <div class="flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+              <button type="button" class="qty-step px-3 py-1.5 font-title text-title-md text-light-on-surface hover:text-light-primary" data-f="minus" aria-label="تقليل الباقة">-</button>
+              <span data-f="count" class="qty-val px-3 py-1.5 font-mono text-mono-md text-light-on-surface tabular-nums">1</span>
+              <button type="button" class="qty-step px-3 py-1.5 font-title text-title-md text-light-on-surface hover:text-light-primary" data-f="plus" aria-label="زيادة الباقة">+</button>
+            </div>
+            <div class="text-left">
+              <span data-f="price" class="font-headline text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg"></span>
+            </div>
+            <button type="button" data-f="remove" aria-label="حذف المنتج" class="text-light-on-surface-variant hover:text-light-error transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">delete</span>
+            </button>
+          </div>
+        </article>
+        </template>
+        <div id="cart-items" class="flex flex-col gap-gutter-md"></div>
+        <div id="cart-empty" hidden class="rounded-md border border-light-outline-variant bg-light-surface p-gutter-xl flex flex-col items-center gap-gutter-md text-center">
+          <h2 class="font-title text-title-lg text-light-on-surface">سلتك فارغة</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant">اختر منتجاً من الكتالوج وحدد مواصفاته لإضافته هنا.</p>
+          <a href="../products/code.html" class="px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-brand-crimson">تصفح المنتجات</a>
+        </div>
+      </div>
+
+      <!-- Order Summary Sidebar -->
+      <aside id="cart-summary" class="lg:col-span-4 rounded-lg border border-light-outline-variant bg-light-surface p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface border-b border-light-outline-variant pb-gutter-sm" data-design-text-token="headline-md">ملخص الطلب</h2>
+
+        <div class="flex flex-col gap-gutter-sm font-body text-body-md">
+          <div class="flex items-center justify-between">
+            <span id="sum-label" class="text-light-on-surface-variant">المجموع الفرعي (منتجان)</span>
+            <span id="sum-sub" class="font-title text-title-md text-light-on-surface tabular-nums">2,330 ج.م</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">فحص ملفات الطباعة</span>
+            <span class="font-label text-label-md text-success">مجاناً</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-light-on-surface-variant">الشحن والتوصيل</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums">85 ج.م</span>
+          </div>
+        </div>
+
+        <!-- Promo Code -->
+        <div class="flex gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+          <input id="promo-input" type="text" aria-label="كود الخصم" placeholder="كود الخصم" class="flex-1 min-w-0 rounded border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-2 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          <button id="promo-btn" type="button" class="px-gutter-md py-2 rounded border border-light-outline-variant bg-light-surface text-light-on-surface font-label text-label-md hover:bg-light-surface-container-low">تطبيق</button>
+        </div>
+        <p id="promo-note" hidden role="status" class="font-label text-label-md text-light-error">كود الخصم غير صالح.</p>
+
+        <div class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+          <span class="font-title text-title-lg text-light-on-surface">الإجمالي النهائي</span>
+          <span id="sum-total" class="font-headline text-headline-md text-light-primary tabular-nums">2,415 ج.م</span>
+        </div>
+
+        <a href="../checkout/code.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-brand-crimson transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">إتمام الطلب والدفع</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        </a>
+
+        <p class="font-label text-label-sm text-light-on-surface-variant text-center" data-design-text-token="label-sm">
+          لن تبدأ الطباعة قبل اعتماد البروفة الرقمية من طرفك
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-light-surface border-t border-light-outline-variant py-12 mt-12">
+    <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <img src="../assets/images/logo.png" alt="CUPS BLACK EG" class="h-10 w-10 object-contain rounded">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">CUPS BLACK EG</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          مطبعة ومتجر إلكتروني متخصص في المواد الدعائية المطبوعة وتغليف العلامات التجارية في مصر.
+        </p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">المنتجات</h3>
+        <a href="../products/code.html?cat=cups" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">أكواب ورقية مخصصة</a>
+        <a href="../products/code.html?cat=stickers" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">رول ستيكر وملصقات</a>
+        <a href="../products/code.html?cat=tags" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">تاجات ورقية وبطاقات</a>
+        <a href="../products/code.html?cat=packaging" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">علب وأكياس تغليف</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">الخدمات</h3>
+        <a href="../product/code.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">تخصيص المنتج ورفع التصميم</a>
+        <a href="../index.html#bulk-quote" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">طلبات الجملة للشركات</a>
+        <a href="../account/code.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">متابعة الطلبات والفواتير</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">تواصل معنا</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant">القاهرة، المنطقة الصناعية — التوصيل لجميع المحافظات</p>
+        <a href="mailto:orders@cupsblack-eg.com" class="hover:text-light-primary font-mono text-mono-md text-light-on-surface tabular-nums" dir="ltr">orders@cupsblack-eg.com</a>
+      </div>
+    </div>
+  </footer>
+
+  
+
+
+  <script src="../assets/site.js"></script>
+</body></html>
